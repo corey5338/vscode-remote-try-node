@@ -1,6 +1,47 @@
 {
-  "dataDate": "",
-  "generatedAt": "2026-12-01T16:26:14.639Z",
-  "stockCount": 0,
-  "stocks": []
+  "dataDate": "2026/12/01",
+  "generatedAt": "2026-12-02T14:01:44.391Z",
+  "stockCount": 5,
+  "stocks": [
+    {
+      "ticker": "DLTR",
+      "rules": [
+        "短期逆張り"
+      ],
+      "limitPrice": "138.8",
+      "signalCount": 1
+    },
+    {
+      "ticker": "NIQ",
+      "rules": [
+        "短期逆張り"
+      ],
+      "limitPrice": "16.02",
+      "signalCount": 1
+    },
+    {
+      "ticker": "THG",
+      "rules": [
+        "短期逆張り"
+      ],
+      "limitPrice": "240.1",
+      "signalCount": 1
+    },
+    {
+      "ticker": "KO",
+      "rules": [
+        "セクター別RS"
+      ],
+      "limitPrice": "92.94",
+      "signalCount": 1
+    },
+    {
+      "ticker": "MPC",
+      "rules": [
+        "ダウ理論"
+      ],
+      "limitPrice": "419.01",
+      "signalCount": 1
+    }
+  ]
 }
