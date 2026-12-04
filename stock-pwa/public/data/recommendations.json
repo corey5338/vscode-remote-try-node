@@ -1,6 +1,6 @@
 {
-  "dataDate": "2026/12/02",
-  "generatedAt": "2026-12-03T16:45:04.089Z",
+  "dataDate": "2026/12/03",
+  "generatedAt": "2026-12-04T09:05:34.082Z",
   "stockCount": 4,
   "stocks": [
     {
@@ -8,7 +8,15 @@
       "rules": [
         "短期逆張り"
       ],
-      "limitPrice": "310.92",
+      "limitPrice": "305.45",
+      "signalCount": 1
+    },
+    {
+      "ticker": "EG",
+      "rules": [
+        "短期逆張り"
+      ],
+      "limitPrice": "404.72",
       "signalCount": 1
     },
     {
@@ -16,23 +24,15 @@
       "rules": [
         "短期逆張り"
       ],
-      "limitPrice": "267.73",
+      "limitPrice": "264.21",
       "signalCount": 1
     },
     {
-      "ticker": "DELL",
+      "ticker": "THG",
       "rules": [
-        "ダウ理論"
+        "短期逆張り"
       ],
-      "limitPrice": "379.04",
-      "signalCount": 1
-    },
-    {
-      "ticker": "MPC",
-      "rules": [
-        "ダウ理論"
-      ],
-      "limitPrice": "388.14",
+      "limitPrice": "234.51",
       "signalCount": 1
     }
   ]
