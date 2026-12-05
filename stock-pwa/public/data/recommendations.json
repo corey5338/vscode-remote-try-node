@@ -1,39 +1,6 @@
 {
-  "dataDate": "2026/12/03",
-  "generatedAt": "2026-12-04T18:14:24.665Z",
-  "stockCount": 4,
-  "stocks": [
-    {
-      "ticker": "AIZ",
-      "rules": [
-        "短期逆張り"
-      ],
-      "limitPrice": "305.45",
-      "signalCount": 1
-    },
-    {
-      "ticker": "EG",
-      "rules": [
-        "短期逆張り"
-      ],
-      "limitPrice": "404.72",
-      "signalCount": 1
-    },
-    {
-      "ticker": "RGA",
-      "rules": [
-        "短期逆張り"
-      ],
-      "limitPrice": "264.21",
-      "signalCount": 1
-    },
-    {
-      "ticker": "THG",
-      "rules": [
-        "短期逆張り"
-      ],
-      "limitPrice": "234.51",
-      "signalCount": 1
-    }
-  ]
+  "dataDate": "",
+  "generatedAt": "2026-12-05T01:11:22.781Z",
+  "stockCount": 0,
+  "stocks": []
 }
