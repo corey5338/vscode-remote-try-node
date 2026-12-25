@@ -1,6 +1,15 @@
 {
-  "dataDate": "",
-  "generatedAt": "2026-12-24T22:05:42.558Z",
-  "stockCount": 0,
-  "stocks": []
+  "dataDate": "2026/12/24",
+  "generatedAt": "2026-12-25T02:41:53.134Z",
+  "stockCount": 1,
+  "stocks": [
+    {
+      "ticker": "SN",
+      "rules": [
+        "ダウ理論"
+      ],
+      "limitPrice": "256.18",
+      "signalCount": 1
+    }
+  ]
 }
