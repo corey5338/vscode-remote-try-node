@@ -1,25 +1,6 @@
 {
-  "dataDate": "2026/12/28",
-  "generatedAt": "2026-12-29T18:13:03.371Z",
-  "stockCount": 2,
-  "stocks": [
-    {
-      "ticker": "MRNA",
-      "rules": [
-        "短期逆張り",
-        "セクター別RS",
-        "ダウ理論"
-      ],
-      "limitPrice": "218.99",
-      "signalCount": 3
-    },
-    {
-      "ticker": "SN",
-      "rules": [
-        "ダウ理論"
-      ],
-      "limitPrice": "256.18",
-      "signalCount": 1
-    }
-  ]
+  "dataDate": "",
+  "generatedAt": "2026-12-29T23:51:02.096Z",
+  "stockCount": 0,
+  "stocks": []
 }
